@@ -71,6 +71,3 @@ Output:
 
 SALMAN NAZAR
 
-## Author
-
-Developed as part of an internship project to understand recommendation system concepts and Java application development.
